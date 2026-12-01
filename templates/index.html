@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <h2>J.A.R.V.I.S</h2>
+            <span class="status">● SYSTEM ONLINE</span>
+        </header>
+
+        <main>
+            <div class="orb-container">
+                <div class="orb">
+                    <div class="orb-shine"></div>
+                </div>
+                <div class="orb-ring ring-one"></div>
+                <div class="orb-ring ring-two"></div>
+            </div>
+
+            <h1>JARVIS</h1>
+            <p id="status">Your personal AI assistant</p>
+	<div class="chat-container">
+    <div class="chat-header">
+        <span>CONVERSATION</span>
+        <button id="clearBtn" onclick="clearChat()">Clear chat</button>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+        <div class="jarvis-message">
+            Hello! I am JARVIS. How can I help you?
+        </div>
+    </div>
+</div>
+
+            <div class="input-area">
+    <button id="micBtn" onclick="startListening()">🎙</button>
+
+    <input type="text" id="command"
+           placeholder="Ask JARVIS something...">
+
+    <button id="sendBtn" onclick="sendCommand()">➤</button>
+</div>
+        </main>
+
+        <footer>PERSONAL AI ASSISTANT</footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

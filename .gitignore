@@ -1,0 +1,10 @@
+
+jarvis_env/
+__pycache__/
+*.pyc
+.env
+whatsapp_profile/
+test_mic.py
+test_voice.py
+st_voice.py
+whatsapp.py
